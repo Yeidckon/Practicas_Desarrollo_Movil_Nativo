@@ -1,0 +1,37 @@
+package com.yeidckon.practica17_arquitectura_mvvm.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Tema claro (pasteles azules y verdes)
+val PrimarioClaro = Color(0xFF3B82A8)
+val SobrePrimarioClaro = Color(0xFFFFFFFF)
+val ContenedorPrimarioClaro = Color(0xFFCDE8F6)
+val SobreContenedorPrimarioClaro = Color(0xFF0B3A52)
+val SecundarioClaro = Color(0xFF4C9A7F)
+val SobreSecundarioClaro = Color(0xFFFFFFFF)
+val ContenedorSecundarioClaro = Color(0xFFCFEFE0)
+val SobreContenedorSecundarioClaro = Color(0xFF0F3D2C)
+val TerciarioClaro = Color(0xFF5BA7A0)
+val FondoClaro = Color(0xFFF3FAFD)
+val SobreFondoClaro = Color(0xFF16262E)
+val VarianteSuperficieClaro = Color(0xFFDDEFEA)
+val SobreVarianteSuperficieClaro = Color(0xFF3B4F4A)
+val ContornoClaro = Color(0xFF6F8A86)
+val ErrorClaro = Color(0xFFB3261E)
+
+// Tema oscuro
+val PrimarioOscuro = Color(0xFF9FD3EE)
+val SobrePrimarioOscuro = Color(0xFF06364D)
+val ContenedorPrimarioOscuro = Color(0xFF1F4F68)
+val SobreContenedorPrimarioOscuro = Color(0xFFCDE8F6)
+val SecundarioOscuro = Color(0xFF9AD9BE)
+val SobreSecundarioOscuro = Color(0xFF0B3826)
+val ContenedorSecundarioOscuro = Color(0xFF2A5A47)
+val SobreContenedorSecundarioOscuro = Color(0xFFCFEFE0)
+val TerciarioOscuro = Color(0xFF8FD0CA)
+val FondoOscuro = Color(0xFF0F1A1F)
+val SobreFondoOscuro = Color(0xFFDCE8EC)
+val VarianteSuperficieOscuro = Color(0xFF2B3E3A)
+val SobreVarianteSuperficieOscuro = Color(0xFFBFD3CE)
+val ContornoOscuro = Color(0xFF88A29E)
+val ErrorOscuro = Color(0xFFFFB4AB)
